@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 922948bce18dfdd4c9d42e9584fb35f6
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - game: {instanceID: 0}
+  - Kaizhen: {instanceID: 0}
+  - Tingzhen: {instanceID: 0}
+  - Wenzhen: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
